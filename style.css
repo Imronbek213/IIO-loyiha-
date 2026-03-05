@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+}
+
+header nav {
+    width: 100%;
+    height: 100vh;
+    background-image:url(./Rectangle\ 9.png);
+    padding-top: 50px;
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+header nav .h {
+    display: flex;
+    justify-content: space-around;
+    gap: 300px;
+}
+
+header nav .h .a {
+    display: flex;
+    gap:70px;
+}
+
+header nav .h .a h1 {
+    color: white;
+}
+
+header nav .h .a a {
+    color: rgb(185, 185, 185);
+    display: flex;
+}
+
+header nav .h .hg {
+    display: flex;
+    gap: 20px;
+}
+
+header nav .s {
+    padding-top: 100px;
+    text-align: center;
+    width: 100%;
+    height: 80px;
+    color: white;
+}
+
+header nav .s .suz {
+    margin: 0 auto;
+    width:560px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+header nav .s .suz p {
+    font-size: 1.4rem;
+}
+
+header nav .s .suz h1 {
+    font-size: 3.5rem;
+    font-family: "Archivo Black", sans-serif;
+}
+
+header nav .s .suz  a{
+    margin: 0 auto;
+    padding:10px 100px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: rgb(57, 107, 255);
+    font-size: 1.4rem;
+}
+
+header .g {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+header .g .suz {
+    width: 340px;
+    text-align: center;
+}
+
+header .g .suz p {
+    font-size: 1.3rem;
+    color: rgb(63, 63, 63);
+}
+
+header .g .suz h1 {
+    font-size: 2.7rem;
+    padding-bottom: 20px;
+}
+
+header .cards {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 100px;
+    margin-bottom: 100px;
+}
+
+header .cards .card {
+    padding: 15px 15px;
+    width: 220px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    box-shadow: 0px 0px 20px rgb(217, 217, 217);
+}
+
+header .cards .card img {
+    margin: 0 auto;
+    width: 50px;
+    color: blue;
+}
+
+header .o {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+header .o .uy img {
+    margin: 0 auto;
+    width: 1000px;
+}
+
+header .o .k img {
+    width: 100px;
+    height: 100px;
+    margin-left: -550px;
+    margin-top: 250px;
+    border-radius: 50%;
+}
+
+header .o .y img {
+    color: blue;
+    width: 30px;
+    height: 30px;
+    margin-top: 283px;
+    margin-left: -512px;
+}
+
+header .cards2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+header .cards2 .card2 {
+    margin: 0 auto;
+    display: flex;
+    width: 1000px;
+    align-items: center;
+    gap: 100px;
+}
+
+header .cards2 .card2 img {
+    width: 500px;
+}
+
+header .cards2 .card2 h1 {
+    font-size: 2.3rem;
+}
+
+header .cards2 .card2 .suz {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+header .cards2 .card2 .suz a{
+    width: 200px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(67, 67, 255);
+    color: white;
+    font-size: 1.4rem;
+    text-align: center;
+    padding-top:5px;
+}
+header .cards3 .card1{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width:950px;
+    text-align: center;
+    color:gery;
+    margin-bottom:2px;
+    color:rgb(76, 76, 76);
+}
+header .cards3 .card2{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width:950px;
+    text-align: center;
+    color:rgb(76, 76, 76);
+}
+header .cards3 .card2{
+    display: flex;
+}
+header .cards3{
+    width: 100%;
+    height:750px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+header .cards3 .card{
+    border:1.5px solid rgb(208, 208, 208);
+    width:500px;
+    height:100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+}
+header .cards3 .card h6{
+    font-size:0.7rem;
+}
+header .cards3 .uz{
+    text-align: center;
+    width:380px;
+    height: 100px;
+    margin-bottom:75px;
+    margin-top:-100px;
+}
+header .cards3 .uz p{
+    padding-top:10px;
+    font-size:1.5rem;
+    color:rgb(57, 57, 57);
+}
+header .cards3 .uz h1{
+    font-size:2.6rem;
+    font-weight:300;
+    color:rgb(57, 57, 57);
+}
+header .cards3 .b{
+    padding: 10px 50px;
+    background-color:rgb(91, 99, 252);
+    border-radius:50px;
+    margin-top:100px;
+}
+header .cards3 .b a{
+    color:white;
+    font-size:1.3rem;
+}
+main {
+    width: 100%;
+    height:700px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+main .dd{
+    width:500px;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+main .dd button{
+    width:320px;
+    height:40px;
+    background-color:rgb(91, 99, 252);
+    border:none;
+    border-radius:50px;
+    margin: 0 auto;
+}
+main .dd button a{
+    color:white;
+    font-size:1.2rem;
+}
+main .dd img{
+    width:150px;
+    margin: 0 auto;
+}
+main .dd .jj img{
+    width: 50px;
+}
+main .dd .jj{
+    margin: 0 auto;
+    width:200px;
+    display: flex;
+    align-items: center;
+    font-size:1.5rem;
+    color:rgb(50, 50, 50);
+}
+main .dd .p p{
+    font-size:1.3rem;
+}
+footer .gf{
+    width: 100%;
+    height: 500px;
+    background-color:#000f26;
+    color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+}
+footer .gf .cs{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+footer .gf .suz{
+    color:white;
+}
+footer .gf .cf{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+footer .gf .cb{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+footer .df .card1{
+    display: flex;
+    gap:20px;
+    margin-bottom:40px;
+}
+
+@media(max-width:480px){
+    header nav .h .a a{
+        display: none;
+    }
+    header nav .h {
+        flex-direction: column;
+    }
+    header nav .s .suz{
+        width: 550px;
+    }
+}
